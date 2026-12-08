@@ -1,6 +1,6 @@
 ---
 title: "Shiyu Jin | Machine Learning Engineer @ Waymo"
-description: "Shiyu Jin is a Machine Learning Engineer at Waymo working on Vision-Language Models (VLMs), with a Ph.D. from UC Berkeley and prior experience at Baidu Research, Google X / Intrinsic, and MERL."
+description: "Shiyu Jin is a Machine Learning Engineer at Waymo working on Vision-Language Models (VLMs), holding a Ph.D. from UC Berkeley with prior experience at Google X / Intrinsic, MERL, and Baidu Research."
 draft: false
 ---
 
@@ -8,7 +8,7 @@ draft: false
 
 I am a **Machine Learning Engineer** at [Waymo](https://waymo.com/), working on **Vision-Language Models (VLMs)** for autonomous driving. Broadly, my work sits at the intersection of **multimodal foundation models, embodied AI, and robot learning**—enabling physical agents to perceive, reason, and act reliably in complex open-world environments.
 
-I received my Ph.D. from [UC Berkeley](https://www.berkeley.edu/) in Dec 2021, advised by [Prof. Masayoshi Tomizuka](https://msc.berkeley.edu/). Previously, I worked at Baidu Research, [Google X](https://x.company/) / [Intrinsic](https://www.intrinsic.ai/), and [MERL](https://www.merl.com/).
+I received my Ph.D. from [UC Berkeley](https://www.berkeley.edu/) in Dec 2021, advised by [Prof. Masayoshi Tomizuka](https://msc.berkeley.edu/). During my doctoral studies, I interned at [Google X](https://x.company/) / [Intrinsic](https://www.intrinsic.ai/) and [MERL](https://www.merl.com/), and subsequently worked at [Baidu Research](http://research.baidu.com/) prior to joining Waymo.
 
 </section>
 
