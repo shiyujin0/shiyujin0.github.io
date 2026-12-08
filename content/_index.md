@@ -6,7 +6,7 @@ draft: false
 
 <section id="about" class="section-block bio-lead">
 
-I am a Machine Learning Engineer at [Waymo](https://waymo.com/), building Vision-Language Models (VLMs) for autonomous driving. My broader research interests include multimodal foundation models, embodied AI, and robotic manipulation.
+I am a Machine Learning Engineer at [Waymo](https://waymo.com/), building Vision-Language Models (VLMs) for autonomous driving. My broader research interests include **multimodal foundation models**, **embodied AI**, and **robotic manipulation**.
 
 I completed my Ph.D. at [UC Berkeley](https://www.berkeley.edu/) in 2021 with [Prof. Masayoshi Tomizuka](https://msc.berkeley.edu/), with research internships at [Google X](https://x.company/) / [Intrinsic](https://www.intrinsic.ai/) and [MERL](https://www.merl.com/). Prior to Waymo, I worked at [Baidu Research](https://github.com/baidu-research).
 
