@@ -1,27 +1,113 @@
+{{- $title := .Site.Title -}}
+{{- if not .IsHome -}}
+  {{- $title = printf "%s | %s" .Title (.Site.Params.author | default .Site.Title) -}}
+{{- end -}}
+{{- $desc := .Description | default .Site.Params.description -}}
+{{- $avatarAbs := (.Site.Params.home_image | default "/images/shiyujin.jpg") | absURL -}}
 <head>
-    <title>{{ .Site.Title }}</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="{{if .IsHome}}{{ $.Site.Params.description }}{{else}}{{.Description}}{{end}}" />
+    <title>{{ $title }}</title>
+    <meta name="description" content="{{ $desc }}">
+    {{- with .Site.Params.keywords }}
+    <meta name="keywords" content="{{ . }}">
+    {{- end }}
+    <meta name="author" content="{{ .Site.Params.author | default "Shiyu Jin" }}">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="{{ .Permalink }}">
 
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="{{ .Site.Params.author | default "Shiyu Jin" }}">
+    <meta property="og:title" content="{{ $title }}">
+    <meta property="og:description" content="{{ $desc }}">
+    <meta property="og:url" content="{{ .Permalink }}">
+    <meta property="og:image" content="{{ $avatarAbs }}">
+    <meta property="profile:first_name" content="Shiyu">
+    <meta property="profile:last_name" content="Jin">
 
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ $title }}">
+    <meta name="twitter:description" content="{{ $desc }}">
+    <meta name="twitter:image" content="{{ $avatarAbs }}">
+
+    <!-- Favicons -->
     <link rel="apple-touch-icon" sizes="180x180" href="/logo/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/logo/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/logo/favicon-16x16.png">
     <link rel="manifest" href="/logo/site.webmanifest">
 
-    {{/* Adds complete override capability */}}
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    {{/* Base theme styles (Bootstrap + FontAwesome) */}}
     {{ $overrideTemplate := resources.Get "sass/override.scss" }}
     {{ $override := $overrideTemplate | resources.ExecuteAsTemplate "css/theme.scss" . | toCSS | minify }}
     <link rel="stylesheet" href="{{ $override.RelPermalink }}">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.1/css/academicons.min.css">
 
-    {{/* Adds custom styles capability */}}
+    {{/* Custom modern academic design overrides */}}
     {{ $customTemplate := resources.Get "sass/custom.scss" }}
     {{ if $customTemplate }}
     {{ $custom := $customTemplate | resources.ExecuteAsTemplate "css/custom.scss" . | toCSS | minify }}
     <link rel="stylesheet" href="{{ $custom.RelPermalink }}">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.1/css/academicons.min.css">
+    {{ end }}
+
+    {{ if .IsHome }}
+    <!-- Structured Data (Schema.org ProfilePage & Person) for Google Knowledge Graph & Search -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://shiyujin0.github.io/",
+      "name": "Shiyu Jin | Senior Robotics & AI Researcher",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://shiyujin0.github.io/#shiyu-jin",
+        "name": "Shiyu Jin",
+        "givenName": "Shiyu",
+        "familyName": "Jin",
+        "jobTitle": "Senior Researcher",
+        "description": "{{ $desc }}",
+        "url": "https://shiyujin0.github.io/",
+        "image": "{{ $avatarAbs }}",
+        "email": "mailto:jsy@berkeley.edu",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Baidu Research",
+          "url": "http://research.baidu.com/"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "University of California, Berkeley",
+            "url": "https://www.berkeley.edu/"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Beijing Institute of Technology"
+          }
+        ],
+        "knowsAbout": [
+          "Robotics",
+          "Embodied AI",
+          "Robot Learning",
+          "Robotic Manipulation",
+          "Multimodal Large Language Models",
+          "Reinforcement Learning",
+          "Deformable Object Manipulation",
+          "Contact-Rich Assembly"
+        ],
+        "sameAs": [
+          "https://scholar.google.com/citations?user=GdYgso8AAAAJ&hl=en",
+          "https://www.linkedin.com/in/shiyu-jin-320553124/",
+          "https://github.com/shiyujin0"
+        ]
+      }
+    }
+    </script>
     {{ end }}
 
     {{ template "_internal/google_analytics.html" . }}

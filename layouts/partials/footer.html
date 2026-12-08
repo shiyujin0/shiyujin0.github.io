@@ -1,0 +1,13 @@
+<footer class="site-footer container">
+    <div class="footer-inner">
+        <span>
+            {{ if .Site.Copyright }}
+                {{ .Site.Copyright | safeHTML }}
+            {{ else }}
+                &copy; {{ now.Year }} Shiyu Jin
+            {{ end }}
+        </span>
+        <span class="footer-sep">&middot;</span>
+        <span>Sunnyvale, California</span>
+    </div>
+</footer>

@@ -1,212 +1,276 @@
 ---
-title: "Introduction"
+title: "Shiyu Jin | Senior Robotics & AI Researcher"
+description: "Shiyu Jin is a Senior Researcher at Baidu Research (Sunnyvale, CA) and UC Berkeley Ph.D. specializing in Embodied AI, Robot Learning, Multimodal LLMs, and Robotic Manipulation."
 draft: false
 ---
 
-I'm a robotic researcher at [Baidu Research](http://research.baidu.com/) in Sunnyvale, California. My research interests focus on robotic manipulation and robot learning.
-
-I obtained my Ph.D. from [UC Berkeley](https://www.berkeley.edu/) in Dec 2021, supervised by [Prof. Masayoshi Tomizuka](https://msc.berkeley.edu/people/tomizuka.html). Before joining Baidu, I had the opportunities to work at [Google X](https://x.company/)/[Intrinsic](https://intrinsic.ai/), [MERL](https://www.merl.com/), [FANUC](https://www.fanucamerica.com/).
-
----
-#### EDUCATION
-Ph.D. in Mechanical Engineering (2021.12) 
-
-University of California, Berkeley
-
-M.S. in Mechanical Engineering (2018.5)
-
-University of California, Berkeley
-
-B.Sc. in Vehicle Engineering (2016.6)
-
-Beijing Institute of Technology, Beijing, China
-
-<!-- ---
-#### News
-
-- **01/2024**: Paper: Distributed Multi-agent Interaction Generation with Imagined Potential Games accepted by American Control Conference (ACC) 2024.
-- **01/2024**: I started as a Research Engineer in the Embodied AI team at Meta FAIR.
-- **12/2023**: I successfully defended my Ph.D. dissertation and obtained the Ph.D. degree.
-- **12/2023**: Paper: Robot manipulation task learning by leveraging se (3) group invariance and equivariance accpeted by IEEE Robotics and Automation Letters (RA-L).
-- **09/2023**: Paper: Efficient Sim-to-real Transfer of Contact-Rich Manipulation Skills with Online Admittance Residual Learning ([website](https://sites.google.com/view/admitlearn)) accepted by CoRL 2023.
-- **06/2023**: Paper: A coarse-to-fine framework for dual-arm manipulation of deformable linear objects with whole-body obstacle avoidance ([video](https://www.youtube.com/watch?v=_m1bVlXw6UI&feature=youtu.be)) won the **Best Paper Award** at the [ICRA 2023 Workshop on Representing and Manipulating Deformable Objects](https://deformable-workshop.github.io/icra2023/).
-
-{{< details "show more" >}}
-- **01/2023**: Paper: A coarse-to-fine framework for dual-arm manipulation of deformable linear objects with whole-body obstacle avoidance accepted by ICRA 2023.
-- **01/2023**: Paper: Zero-Shot Policy Transfer with Disentangled Task Representation of Meta-Reinforcement Learning accepted by ICRA 2023.
-- **05/2022**: I begin my Resident at (Google) X, the Moonshot Factory on the Everyday Robots project.
-- **05/2022**: Paper: Safe Online Gain Optimization for Cartesian Space Variable Impedance Control accepted by CASE 2022
-- **02/2022** Paper: Offline-Online Learning of Deformation Model for Cable Manipulation With Graph Neural Networks accepted by IEEE Robotics and Automation Letters (RA-L).
-- **02/2022**: Paper: Robotic cable routing with spatial representation accepted by IEEE Robotics and Automation Letters (RA-L).
-- **01/2022**: Paper: Learning Insertion Primitives with Discrete-Continuous Hybrid Action Space for Robotic Assembly Tasks accepted by ICRA 2022
-- **01/2022**: Paper: BPOMP: A Bilevel Path Optimization Formulation for Motion Planning  accepted by ACC 2022
-- **06/2021**: Paper: Trajectory Splitting: A Distributed Formulation for Collision Avoiding Trajectory Optimization accepted by IROS 2021.
-- **06/2021**: Paper: Online Learning of Unknown Dynamics for Model-Based Controllers in Legged Locomotion accepted by IEEE Robotics and Automation Letters (RA-L).
-- **01/2021**: Paper: Contact Pose Identification for Peg-in-hole Assembly under Uncertainties accepted by ACC 2020.
-- **05/2020**: I begin my robotics research intern at (Google) X, the Moonshot Factory.
-- **06/2019**: Paper: Robust Deformation Model Approximation for Robotic Cable Manipulation accepted by IROS 2019.
-- **07/2019**: I begin my robotics reserach intern at FANUC Advanced Reserach Laboratory.
-- **07/2018**: Paper: A Framework for Manipulating Deformable Linear Objects by Coherent Point Drift accepted by IEEE Robotics and Automation Letters (RA-L).
-{{< /details >}} -->
-
----
-#### Research
-
-{{< columns "/images/reasoning_grasping.png" "200px" "100px">}}
-**Reasoning Grasping via Multimodal Large Language Model**
-
-**Shiyu Jin**, Jinxuan Xu, Yutian Lei, Liangjun Zhang
-
-Under review
-
-\[[Paper](https://arxiv.org/pdf/2402.06798.pdf)\] 
-{{< /columns >}}
-
-{{< columns "/images/rt_grasp.png" "200px" "170px">}}
-**Reasoning Tuning Grasp: Adapting Multimodal Large Language Models for Robotic Grasping**
-
-Jinxuan Xu, **Shiyu Jin**, Yutian Lei, Yuqian Zhang, Liangjun Zhang
-
-Workshop in CoRL 2023
-
-Under review
-
-\[[Paper](https://openreview.net/pdf?id=3mKb5iyZ2V)\] \[[Website](https://sites.google.com/view/rt-grasp)]
-{{< /columns >}}
-
-
-{{< columns "/images/vihe_combined.gif" "200px" "120px">}}
-**Transformer-Based 3D Object Manipulation using Virtual In-Hand Views**
-
-Weiyao Wang, Yutian Lei, **Shiyu Jin**, Gregory D. Hager, Liangjun Zhang
-
-Workshop in CoRL 2023
-
-Under review
-
-\[[Website](https://vihe-3d.github.io/)\]
-{{< /columns >}}
-
-{{< columns "/images/rigid_excavation.png" "200px" "120px">}}
-**Robotic Excavation of Rigid Objects using Offline Reinforcement Learning**
-
-**Shiyu Jin**, Zhixian Ye, Liangjun Zhang
-
-Under review
-
-\[[Paper](https://arxiv.org/pdf/2303.16427.pdf)\] 
-{{< /columns >}}
-
-{{< columns "/images/RL_llm.png" "200px" "120px">}}
-**RLingua: Improving Reinforcement Learning Sample Efficiency in Robotic Manipulations with Large Language Models**
-
-Liangliang Chen, Yutian Lei, **Shiyu Jin**, Ying Zhang, Liangjun Zhang
-
-IEEE Robotics and Automation Letters (RA-L) 2024 (Accepted)
-
-\[[Website](https://rlingua.github.io/)\] 
-{{< /columns >}}
-
-{{< columns "/images/excavation_gif.gif" "200px" "135px">}}
-**Autonomous Excavator System for Construction Earth Moving**
-
-**Shiyu Jin**, Liuwang Kang, Yuan-Chih Peng, Zhenpeng He, Ruitao Song, Lingfeng Qian, Liangjun Zhang
-
-Workshop in ICRA 2023, workshop in RSS 2023
-
-\[[Paper](https://www.iaarc.org/publications/fulltext/07_ICRA_2023_Paper_42.pdf)\]  \[[Video](https://www.youtube.com/watch?v=mMPLjP5OVNk)]
-{{< /columns >}}
-
-{{< columns "/images/wheel_loader_simulation.gif" "200px" "135px">}}
-**Autonomous Wheel Loader Simulation**
-
-**Shiyu Jin**
-
-{{< /columns >}}
-
-{{< columns "/images/water_scooping.gif" "200px" "170px">}}
-**Goats: Goal sampling adaptation for scooping with curriculum reinforcement learning**
-
-Yaru Niu,  **Shiyu Jin**,  Zeqing Zhang,  Jiacheng Zhu,  Ding Zhao,  Liangjun Zhang
-
-IROS 2023
-
-\[[Paper](https://arxiv.org/pdf/2303.05193.pdf)\] \[[Website](https://sites.google.com/view/goatscooping)\]
-{{< /columns >}}
-
-
-{{< columns "/images/cable_routing_ral22.png" "200px" "125px">}}
-**Robotic Cable Routing with Spatial Representation**
-
-**Shiyu Jin**, Wenzhao Lian, Changhao Wang, Masayoshi Tomizuka, Stefan Schaal
-
-IEEE Robotics and Automation Letters (RA-L) 2022
-
-\[[Paper](https://lianwenzhao.github.io/cable_routing.pdf)\] \[[Code](https://github.com/shiyujin0/cable_routing)\]
-{{< /columns >}}
-
-
-{{< columns "/images/ral22_gnn.gif" "200px" "130px">}}
-**Offline-Online Learning of Deformation Model for Cable Manipulation with Graph Neural Networks**
-
-Changhao Wang, Yuyou Zhang, Xiang Zhang, Zheng Wu, Xinghao Zhu, **Shiyu Jin**, Te Tang, Masayoshi Tomizuka
-
-IEEE Robotics and Automation Letters (RA-L) 2022
-
-\[[Paper](https://arxiv.org/pdf/2203.15004.pdf)\] \[[Website](https://msc.berkeley.edu/research/deformable-GNN.html)\] \[[Code](https://github.com/ChanghaoWang/cable_manipulation_gnn)\]
-{{< /columns >}}
-
-
-
-{{< columns "/images/insert_primitive.gif" "200px" "135px">}}
-**Learning Insertion Primitives with Hybrid Action Space for Robotic Assembly Tasks**
-
-Xiang Zhang, **Shiyu Jin**, Changhao Wang, Xinghao Zhu, Masayoshi Tomizuka
-
-ICRA 2022
-
-\[[Paper](https://arxiv.org/pdf/2110.12618.pdf)\] \[[Website](https://msc.berkeley.edu/research/insertion-primitives.html)\]
-{{< /columns >}}
-
-
-{{< columns "/images/bpomp.gif" "200px" "135px">}}
-**BPOMP: A Bilevel Path Optimization Formulation for Motion Planning**
-
-Changhao Wang, Hsien-Chung Lin, **Shiyu Jin**, Xinghao Zhu, Liting Sun, Masayoshi Tomizuka
-
-American Control Conference (ACC) 2022
-
-\[[Paper](https://ieeexplore.ieee.org/document/9867454)\] \[[Website](https://changhaowang.github.io/BPOMP/BPOMP.html)\]
-{{< /columns >}}
-
-{{< columns "/images/belt_drive_unit.gif" "200px" "150px">}}
-**Trajectory Optimization for Manipulation of Deformable Objects: Assembly of Belt Drive Units**
-
-**Shiyu Jin**, Diego Romeres, Arvind Ragunathan, Devesh K. Jha， Masayoshi Tomizuka
-
-ICRA 2021
-
-\[[Paper](https://arxiv.org/pdf/2106.00898.pdf)\] 
-{{< /columns >}}
-
-
-{{< columns "/images/contact_pose_id.png" "200px" "150px">}}
-**Contact pose identification for peg-in-hole assembly under uncertainties**
-
-**Shiyu Jin**, Xinghao Zhu, Changhao Wang, Masayoshi Tomizuka
-
-American Control Conference (ACC) 2021
-
-\[[Paper](https://arxiv.org/pdf/2101.12467)\]
-{{< /columns >}}
-
-
-{{< columns "/images/sprrwls.gif" "200px" "120px">}}
-**Robust deformation model approximation for robotic cable manipulation**
-
-**Shiyu Jin***, Changhao Wang*, Masayoshi Tomizuka
-
-IROS 2019
-
-\[[Paper](https://ieeexplore.ieee.org/abstract/document/8968157)\] \[[Website](https://changhaowang.github.io/IROS2019/SPRRWLS)\]
-{{< /columns >}}
+<section id="about" class="section-block bio-lead">
+
+I am a **Senior Researcher** at [Baidu Research](http://research.baidu.com/) in Sunnyvale, California. My research lies at the intersection of **robot learning, embodied AI, and dexterous robotic manipulation**, focusing on bridging **multimodal foundation models (VLMs/LLMs)**, **reinforcement learning**, and **physics-informed spatial representations** so robots can reason, adapt, and interact reliably in unstructured real-world environments.
+
+I received my Ph.D. (2021) and M.S. (2018) in Mechanical Engineering from the [University of California, Berkeley](https://www.berkeley.edu/), advised by [Prof. Masayoshi Tomizuka](https://msc.berkeley.edu/people/tomizuka.html) in the Mechanical Systems Control (MSC) Lab. Across academia and industry—including prior research roles and internships at [Google X](https://x.company/) / [Intrinsic](https://www.intrinsic.ai/), [Mitsubishi Electric Research Laboratories (MERL)](https://www.merl.com/), and [FANUC](https://www.fanucamerica.com/)—I have built learning and control algorithms spanning foundation-model-driven grasping, contact-rich precision assembly, deformable linear object manipulation, and autonomous heavy machinery.
+
+</section>
+
+<section id="experience" class="profile-grid">
+  <div class="info-card">
+    <h2 class="info-card-title"><i class="fas fa-briefcase" aria-hidden="true"></i> Research &amp; Industry Experience</h2>
+    <ul class="timeline-list">
+      <li class="timeline-item">
+        <div class="timeline-role">Senior Researcher</div>
+        <div class="timeline-org">Baidu Research (Robotics &amp; Autonomous Driving Lab)</div>
+        <div class="timeline-meta">Sunnyvale, CA &middot; Multimodal LLMs, RL &amp; Autonomous Manipulation</div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-role">Prior Industry Robotics Research</div>
+        <div class="timeline-org">Google X / Intrinsic &middot; MERL &middot; FANUC</div>
+        <div class="timeline-meta">Industrial Assembly, Deformable Manipulation &amp; Robot Learning</div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-role">Graduate Student Researcher</div>
+        <div class="timeline-org">UC Berkeley &middot; Mechanical Systems Control (MSC) Lab</div>
+        <div class="timeline-meta">Berkeley, CA &middot; Advisor: Prof. Masayoshi Tomizuka</div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="info-card">
+    <h2 class="info-card-title"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Education</h2>
+    <ul class="timeline-list">
+      <li class="timeline-item">
+        <div class="timeline-role">Ph.D. in Mechanical Engineering</div>
+        <div class="timeline-org">University of California, Berkeley</div>
+        <div class="timeline-meta">Dec 2021 &middot; Advisor: Prof. Masayoshi Tomizuka</div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-role">M.S. in Mechanical Engineering</div>
+        <div class="timeline-org">University of California, Berkeley</div>
+        <div class="timeline-meta">May 2018</div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-role">B.Sc. in Vehicle Engineering</div>
+        <div class="timeline-org">Beijing Institute of Technology</div>
+        <div class="timeline-meta">Jun 2016 &middot; Beijing, China</div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="publications" class="section-block">
+  <div class="pub-header-wrap">
+    <h2 class="section-heading">Publications &amp; Research</h2>
+    <div class="pub-filters" role="toolbar" aria-label="Filter publications by topic">
+      <button type="button" class="pub-filter-btn active" data-filter="all" aria-pressed="true">All (15)</button>
+      <button type="button" class="pub-filter-btn" data-filter="selected" aria-pressed="false">Selected</button>
+      <button type="button" class="pub-filter-btn" data-filter="vlm" aria-pressed="false">Foundation Models &amp; 3D</button>
+      <button type="button" class="pub-filter-btn" data-filter="rl" aria-pressed="false">RL &amp; Autonomous Systems</button>
+      <button type="button" class="pub-filter-btn" data-filter="manipulation" aria-pressed="false">Deformable &amp; Assembly</button>
+    </div>
+  </div>
+
+  <div class="pub-list">
+
+{{< pub
+  img="/images/reasoning_grasping.png"
+  fit="contain"
+  title="Reasoning Grasping via Multimodal Large Language Model"
+  authors="**Shiyu Jin**, Jinxuan Xu, Yutian Lei, Liangjun Zhang"
+  venue="CoRL 2024"
+  category="vlm"
+  featured="true"
+  paper="https://arxiv.org/pdf/2402.06798.pdf"
+  website="https://reasoning-grasping.github.io/"
+>}}
+End-to-end multimodal LLM framework and benchmark enabling object- and part-level robotic grasping from implicit human instructions and world knowledge.
+{{< /pub >}}
+
+{{< pub
+  img="/images/rt_grasp.png"
+  fit="contain"
+  title="RT-Grasp: Reasoning Tuning Robotic Grasping via Multi-modal Large Language Model"
+  authors="Jinxuan Xu, **Shiyu Jin**, Yutian Lei, Yuqian Zhang, Liangjun Zhang"
+  venue="IROS 2024"
+  venue_note="Also presented at CoRL 2023 Workshop"
+  category="vlm"
+  featured="true"
+  paper="https://arxiv.org/pdf/2411.05212.pdf"
+  website="https://sites.google.com/view/rt-grasp"
+>}}
+Reasoning-tuning methodology adapting multimodal LLMs to bridge semantic chain-of-thought reasoning with precise numerical grasp pose prediction.
+{{< /pub >}}
+
+{{< pub
+  img="/images/vihe_combined.gif"
+  fit="cover"
+  title="VIHE: Virtual In-Hand Eye Transformer for 3D Robotic Manipulation"
+  authors="Weiyao Wang, Yutian Lei, **Shiyu Jin**, Gregory D. Hager, Liangjun Zhang"
+  venue="IROS 2024"
+  venue_note="Also presented at CoRL 2023 Workshop"
+  category="vlm"
+  featured="true"
+  paper="https://arxiv.org/pdf/2403.11461.pdf"
+  website="https://vihe-3d.github.io/"
+>}}
+Action-aware virtual in-hand view rendering with 3D Transformers for high-precision 6-DoF robotic manipulation tasks.
+{{< /pub >}}
+
+{{< pub
+  img="/images/RL_llm.png"
+  fit="contain"
+  title="RLingua: Improving Reinforcement Learning Sample Efficiency in Robotic Manipulations with Large Language Models"
+  authors="Liangliang Chen, Yutian Lei, **Shiyu Jin**, Ying Zhang, Liangjun Zhang"
+  venue="IEEE RA-L 2024"
+  category="vlm rl"
+  featured="true"
+  paper="https://arxiv.org/pdf/2403.06420.pdf"
+  website="https://rlingua.github.io/"
+>}}
+Extracts rule-based controller priors from LLMs via prompt engineering to dramatically accelerate reinforcement learning sample efficiency in manipulation.
+{{< /pub >}}
+
+{{< pub
+  img="/images/water_scooping.gif"
+  fit="contain"
+  title="GOATS: Goal Sampling Adaptation for Scooping with Curriculum Reinforcement Learning"
+  authors="Yaru Niu, **Shiyu Jin**, Zeqing Zhang, Jiacheng Zhu, Ding Zhao, Liangjun Zhang"
+  venue="IROS 2023"
+  category="rl"
+  paper="https://arxiv.org/pdf/2303.05193.pdf"
+  website="https://sites.google.com/view/goatscooping"
+>}}
+Adaptive curriculum goal-sampling strategy improving RL generalization across complex deformable and fluid-material scooping dynamics.
+{{< /pub >}}
+
+{{< pub
+  img="/images/rigid_excavation.png"
+  fit="contain"
+  title="Robotic Excavation of Rigid Objects using Offline Reinforcement Learning"
+  authors="**Shiyu Jin**, Zhixian Ye, Liangjun Zhang"
+  venue="arXiv 2023"
+  category="rl"
+  paper="https://arxiv.org/pdf/2303.16427.pdf"
+>}}
+Offline RL framework learning robust rigid-object excavation policies from pre-collected interaction trajectories in cluttered granular media.
+{{< /pub >}}
+
+{{< pub
+  img="/images/excavation_gif.gif"
+  fit="cover"
+  title="Autonomous Excavator System for Construction Earth Moving"
+  authors="**Shiyu Jin**, Liuwang Kang, Yuan-Chih Peng, Zhenpeng He, Ruitao Song, Lingfeng Qian, Liangjun Zhang"
+  venue="ISARC / ICRA & RSS Workshops 2023"
+  category="rl"
+  featured="true"
+  paper="https://www.iaarc.org/publications/fulltext/07_ICRA_2023_Paper_42.pdf"
+  video="https://www.youtube.com/watch?v=mMPLjP5OVNk"
+>}}
+Full-stack perception, planning, and control system deployed on full-scale autonomous excavators for continuous real-world earth-moving operations.
+{{< /pub >}}
+
+{{< pub
+  img="/images/wheel_loader_simulation.gif"
+  fit="cover"
+  title="Autonomous Wheel Loader Simulation"
+  authors="**Shiyu Jin**"
+  venue="Simulation & Autonomy"
+  category="rl"
+>}}
+Physics and granular-material interaction simulation platform for developing and evaluating autonomous wheel-loader loading policies.
+{{< /pub >}}
+
+{{< pub
+  img="/images/cable_routing_ral22.png"
+  fit="contain"
+  title="Robotic Cable Routing with Spatial Representation"
+  authors="**Shiyu Jin**, Wenzhao Lian, Changhao Wang, Masayoshi Tomizuka, Stefan Schaal"
+  venue="IEEE RA-L 2022"
+  category="manipulation"
+  featured="true"
+  paper="https://lianwenzhao.github.io/cable_routing.pdf"
+  code="https://github.com/shiyujin0/cable_routing"
+>}}
+Hierarchical spatial representation integrating high-level path planning and low-level manipulation primitives for multi-fixture deformable cable routing.
+{{< /pub >}}
+
+{{< pub
+  img="/images/ral22_gnn.gif"
+  fit="cover"
+  title="Offline-Online Learning of Deformation Model for Cable Manipulation with Graph Neural Networks"
+  authors="Changhao Wang, Yuyou Zhang, Xiang Zhang, Zheng Wu, Xinghao Zhu, **Shiyu Jin**, Te Tang, Masayoshi Tomizuka"
+  venue="IEEE RA-L 2022"
+  category="manipulation"
+  paper="https://arxiv.org/pdf/2203.15004.pdf"
+  website="https://msc.berkeley.edu/research/deformable-GNN.html"
+  code="https://github.com/ChanghaoWang/cable_manipulation_gnn"
+>}}
+Combines offline Graph Neural Network deformation pretraining with online residual adaptation for accurate real-time cable manipulation.
+{{< /pub >}}
+
+{{< pub
+  img="/images/insert_primitive.gif"
+  fit="cover"
+  title="Learning Insertion Primitives with Hybrid Action Space for Robotic Assembly Tasks"
+  authors="Xiang Zhang, **Shiyu Jin**, Changhao Wang, Xinghao Zhu, Masayoshi Tomizuka"
+  venue="ICRA 2022"
+  category="manipulation rl"
+  featured="true"
+  paper="https://arxiv.org/pdf/2110.12618.pdf"
+  website="https://msc.berkeley.edu/research/insertion-primitives.html"
+>}}
+Discrete-continuous hybrid action reinforcement learning enabling reliable contact-rich precision assembly via parameterized insertion primitives.
+{{< /pub >}}
+
+{{< pub
+  img="/images/bpomp.gif"
+  fit="contain"
+  title="BPOMP: A Bilevel Path Optimization Formulation for Motion Planning"
+  authors="Changhao Wang, Hsien-Chung Lin, **Shiyu Jin**, Xinghao Zhu, Liting Sun, Masayoshi Tomizuka"
+  venue="ACC 2022"
+  category="manipulation"
+  paper="https://ieeexplore.ieee.org/document/9867454"
+  website="https://changhaowang.github.io/BPOMP/BPOMP.html"
+>}}
+Bilevel trajectory optimization formulation accelerating collision-free robot motion planning in constrained workspaces.
+{{< /pub >}}
+
+{{< pub
+  img="/images/belt_drive_unit.gif"
+  fit="contain"
+  title="Trajectory Optimization for Manipulation of Deformable Objects: Assembly of Belt Drive Units"
+  authors="**Shiyu Jin**, Diego Romeres, Arvind Ragunathan, Devesh K. Jha, Masayoshi Tomizuka"
+  venue="ICRA 2021"
+  category="manipulation"
+  featured="true"
+  paper="https://arxiv.org/pdf/2106.00898.pdf"
+>}}
+Model-based trajectory optimization under tension and geometric constraints for automated deformable belt-drive unit assembly.
+{{< /pub >}}
+
+{{< pub
+  img="/images/contact_pose_id.png"
+  fit="contain"
+  title="Contact Pose Identification for Peg-in-Hole Assembly under Uncertainties"
+  authors="**Shiyu Jin**, Xinghao Zhu, Changhao Wang, Masayoshi Tomizuka"
+  venue="ACC 2021"
+  category="manipulation"
+  paper="https://arxiv.org/pdf/2101.12467.pdf"
+>}}
+Exploratory tilt-then-rotate force/torque sensing strategy paired with deep classification for precision peg-in-hole assembly under pose uncertainty.
+{{< /pub >}}
+
+{{< pub
+  img="/images/sprrwls.gif"
+  fit="contain"
+  title="Robust Deformation Model Approximation for Robotic Cable Manipulation"
+  authors="**Shiyu Jin***, Changhao Wang*, Masayoshi Tomizuka"
+  venue="IROS 2019"
+  venue_note="* Equal contribution"
+  category="manipulation"
+  paper="https://ieeexplore.ieee.org/abstract/document/8968157"
+  website="https://changhaowang.github.io/IROS2019/SPRRWLS"
+>}}
+Outlier-robust online Jacobian approximation enabling closed-loop real-time shape servoing of deformable cables.
+{{< /pub >}}
+
+  </div>
+</section>

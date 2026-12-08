@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ if .Site.LanguageCode }}{{ .Site.LanguageCode }}{{ else }}en{{ end }}">
+    {{- partial "head.html" . -}}
+    <body>
+        <div id="content" class="mx-auto">
+            {{- partial "header.html" . -}}
+            <main class="container site-main">
+                {{- block "main" . }}{{- end }}
+            </main>
+        </div>
+        {{- partial "footer.html" . -}}
+        <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var buttons = document.querySelectorAll(".pub-filter-btn");
+            var cards = document.querySelectorAll(".pub-card");
+            if (!buttons.length || !cards.length) return;
+            buttons.forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    var filter = btn.getAttribute("data-filter");
+                    buttons.forEach(function (b) {
+                        b.classList.remove("active");
+                        b.setAttribute("aria-pressed", "false");
+                    });
+                    btn.classList.add("active");
+                    btn.setAttribute("aria-pressed", "true");
+                    cards.forEach(function (card) {
+                        var cats = (card.getAttribute("data-category") || "").split(/\s+/);
+                        if (filter === "all" || cats.indexOf(filter) !== -1) {
+                            card.style.display = "";
+                        } else {
+                            card.style.display = "none";
+                        }
+                    });
+                });
+            });
+        });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,70 @@
+{{- $img := .Get "img" -}}
+{{- $title := .Get "title" -}}
+{{- $authors := .Get "authors" -}}
+{{- $venue := .Get "venue" -}}
+{{- $venueNote := .Get "venue_note" -}}
+{{- $category := .Get "category" | default "all" -}}
+{{- $featured := .Get "featured" | default "false" -}}
+{{- $paper := .Get "paper" -}}
+{{- $website := .Get "website" -}}
+{{- $code := .Get "code" -}}
+{{- $video := .Get "video" -}}
+{{- $fit := .Get "fit" | default "cover" -}}
+<article class="pub-card{{ if eq $featured "true" }} pub-card-featured{{ end }}" data-category="{{ $category }}{{ if eq $featured "true" }} selected{{ end }}">
+    <div class="pub-thumb-wrap">
+        {{- $primaryLink := or $website $paper $video $code -}}
+        {{- if $primaryLink -}}
+        <a href="{{ $primaryLink | safeURL }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pub-thumb{{ if eq $fit "contain" }} pub-thumb-contain{{ end }}" src="{{ $img }}" alt="{{ $title }} — Shiyu Jin" loading="lazy" />
+        </a>
+        {{- else -}}
+        <img class="pub-thumb{{ if eq $fit "contain" }} pub-thumb-contain{{ end }}" src="{{ $img }}" alt="{{ $title }} — Shiyu Jin" loading="lazy" />
+        {{- end -}}
+    </div>
+    <div class="pub-body">
+        <h3 class="pub-title">
+            {{- if $paper -}}
+            <a href="{{ $paper | safeURL }}" target="_blank" rel="noopener">{{ $title }}</a>
+            {{- else if $website -}}
+            <a href="{{ $website | safeURL }}" target="_blank" rel="noopener">{{ $title }}</a>
+            {{- else -}}
+            {{ $title }}
+            {{- end -}}
+        </h3>
+        <p class="pub-authors">{{ $authors | markdownify }}</p>
+        {{- if or $venue $venueNote -}}
+        <div class="pub-meta">
+            {{- with $venue -}}<span class="pub-venue">{{ . }}</span>{{- end -}}
+            {{- with $venueNote -}}<span class="pub-venue-note">{{ . }}</span>{{- end -}}
+        </div>
+        {{- end -}}
+        {{- $summary := strings.Trim .Inner " \n\r\t" -}}
+        {{- if $summary -}}
+        <p class="pub-summary">{{ $summary | markdownify }}</p>
+        {{- end -}}
+        {{- if or $paper $website $code $video -}}
+        <div class="pub-links">
+            {{- with $paper -}}
+            <a class="pub-btn" href="{{ . | safeURL }}" target="_blank" rel="noopener">
+                <i class="fas fa-file-pdf" aria-hidden="true"></i> Paper
+            </a>
+            {{- end -}}
+            {{- with $website -}}
+            <a class="pub-btn" href="{{ . | safeURL }}" target="_blank" rel="noopener">
+                <i class="fas fa-globe" aria-hidden="true"></i> Project
+            </a>
+            {{- end -}}
+            {{- with $code -}}
+            <a class="pub-btn" href="{{ . | safeURL }}" target="_blank" rel="noopener">
+                <i class="fab fa-github" aria-hidden="true"></i> Code
+            </a>
+            {{- end -}}
+            {{- with $video -}}
+            <a class="pub-btn" href="{{ . | safeURL }}" target="_blank" rel="noopener">
+                <i class="fas fa-play-circle" aria-hidden="true"></i> Video
+            </a>
+            {{- end -}}
+        </div>
+        {{- end -}}
+    </div>
+</article>

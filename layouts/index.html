@@ -1,0 +1,9 @@
+{{ define "main" }}
+    {{ if .Content }}
+        <div class="home-content">
+            {{ .Content }}
+        </div>
+    {{ else }}
+        {{- partial "category-posts.html" . -}}
+    {{ end }}
+{{ end }}

@@ -1,31 +1,58 @@
 baseURL = "https://shiyujin0.github.io/"
-title = "Shiyu Jin's Personal Homepage"
+title = "Shiyu Jin | Senior Robotics & AI Researcher (Ph.D., UC Berkeley)"
 languageCode = "en-us"
 theme = "devise"
-relativeURLs = true
+relativeURLs = false
 enableEmoji = true
 googleAnalytics = "G-4KBSJL08XE"
 enableRobotsTXT = true
-copyright = "&copy; Copyright 2024, Shiyu Jin"
+disableKinds = ["taxonomy", "term"]
+copyright = "&copy; 2026 Shiyu Jin"
 
-# Configuration Features
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
 [params]
-  description = "I am a Robotic researcher at Baidu Research working on robotics manipulation."      # Your meta description of the site
-  header_title = "Shiyu Jin"                 # Your header title
-  header_subtitle = "Senior Researcher @ Baidu Research, Ph.D. UC Berkeley" # Your header subtitle
-  header_email = "Email: jsy [at] berkeley [dot] edu"
-  home_image = "/images/shiyujin.jpg"          # Path to header image starting from the static directory (optional)
-  recent_posts = 0                           # Max amount of recent posts to show
-  [params.style]                             # CSS style overrides
-    backgroundColor = "#f8f9fa"
+  author = "Shiyu Jin"
+  description = "Shiyu Jin is a Senior Researcher at Baidu Research (Sunnyvale, CA) and UC Berkeley Ph.D. specializing in Embodied AI, Robot Learning, Multimodal LLMs, and Robotic Manipulation."
+  keywords = "Shiyu Jin, Robotics Researcher, Embodied AI, Robot Learning, Robotic Manipulation, Multimodal Large Language Model, Reinforcement Learning, Deformable Object Manipulation, UC Berkeley, Baidu Research, Masayoshi Tomizuka"
+  header_title = "Shiyu Jin"
+  header_subtitle = "Senior Researcher @ Baidu Research · Ph.D., UC Berkeley"
+  header_email = "jsy [at] berkeley [dot] edu"
+  home_image = "/images/shiyujin.jpg"
+  recent_posts = 0
+  research_tags = [
+    "Embodied AI & Robot Learning",
+    "Multimodal Foundation Models",
+    "Contact-Rich & Deformable Manipulation"
+  ]
+  # Uncomment the line below once you drop your CV PDF into static/files/Shiyu_Jin_CV.pdf
+  # cv_url = "/files/Shiyu_Jin_CV.pdf"
+
+  [params.style]
+    backgroundColor = "#ffffff"
     homeImageBorderColor = "#ffffff"
-    fontFamilyBase = "Helvetica Neue"        # First-choice font
-    fontColor = "#212529"
+    fontFamilyBase = "Inter"
+    fontColor = "#0f172a"
+
   [[params.social]]
-    fa_icon = "fab fa-linkedin-in fa-2x"
-    href = "https://www.linkedin.com/in/shiyu-jin-320553124/"
-  [[params.social]]
-    fa_icon = "ai ai-google-scholar-square ai-2x"
+    label = "Google Scholar"
+    fa_icon = "fas fa-graduation-cap"
     href = "https://scholar.google.com/citations?user=GdYgso8AAAAJ&hl=en"
 
+  [[params.social]]
+    label = "GitHub"
+    fa_icon = "fab fa-github"
+    href = "https://github.com/shiyujin0"
 
+  [[params.social]]
+    label = "LinkedIn"
+    fa_icon = "fab fa-linkedin-in"
+    href = "https://www.linkedin.com/in/shiyu-jin-320553124/"
+
+  [[params.social]]
+    label = "Email"
+    fa_icon = "fas fa-envelope"
+    href = "mailto:jsy@berkeley.edu"
