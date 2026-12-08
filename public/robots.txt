@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shiyujin0.github.io/sitemap.xml
+Sitemap: https://shiyujin.com/sitemap.xml
