@@ -8,7 +8,7 @@ draft: false
 
 I am a **Machine Learning Engineer** at [Waymo](https://waymo.com/), working on **Vision-Language Models (VLMs)** for autonomous driving. Broadly, my work sits at the intersection of **multimodal foundation models, embodied AI, and robot learning**—enabling physical agents to perceive, reason, and act reliably in complex open-world environments.
 
-Previously, I was a **Senior Researcher** at Baidu Research, working on multimodal LLM-driven robotic grasping, sample-efficient reinforcement learning, and autonomous manipulation. I received my Ph.D. from [UC Berkeley](https://www.berkeley.edu/) in Dec 2021, advised by [Prof. Masayoshi Tomizuka](https://msc.berkeley.edu/people/tomizuka.html), and gained earlier industry research experience at [Google X](https://x.company/) / [Intrinsic](https://www.intrinsic.ai/) and [MERL](https://www.merl.com/).
+Previously, I was a **Senior Researcher** at Baidu Research, working on multimodal LLM-driven robotic grasping, sample-efficient reinforcement learning, and autonomous manipulation. I received my Ph.D. from [UC Berkeley](https://www.berkeley.edu/) in Dec 2021, advised by [Prof. Masayoshi Tomizuka](https://msc.berkeley.edu/), and gained earlier industry research experience at [Google X](https://x.company/) / [Intrinsic](https://www.intrinsic.ai/) and [MERL](https://www.merl.com/).
 
 </section>
 
