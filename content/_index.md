@@ -1,35 +1,35 @@
 ---
-title: "Shiyu Jin | Senior Robotics & AI Researcher"
-description: "Shiyu Jin is a Senior Researcher at Baidu Research (Sunnyvale, CA) and UC Berkeley Ph.D. specializing in Embodied AI, Robot Learning, Multimodal LLMs, and Robotic Manipulation."
+title: "Shiyu Jin | Machine Learning Engineer @ Waymo"
+description: "Shiyu Jin is a Machine Learning Engineer at Waymo working on Vision-Language Models (VLMs), previously Senior Researcher at Baidu Research, and Ph.D. from UC Berkeley."
 draft: false
 ---
 
 <section id="about" class="section-block bio-lead">
 
-I am a **Senior Researcher** at [Baidu Research](http://research.baidu.com/) in Sunnyvale, California. My research lies at the intersection of **robot learning, embodied AI, and dexterous robotic manipulation**, focusing on bridging **multimodal foundation models (VLMs/LLMs)**, **reinforcement learning**, and **physics-informed spatial representations** so robots can reason, adapt, and interact reliably in unstructured real-world environments.
+I am a **Machine Learning Engineer** at [Waymo](https://waymo.com/), working on **Vision-Language Models (VLMs)** for autonomous driving. Broadly, my work sits at the intersection of **multimodal foundation models, embodied AI, and robot learning**—enabling physical agents to perceive, reason, and act reliably in complex open-world environments.
 
-I received my Ph.D. (2021) and M.S. (2018) in Mechanical Engineering from the [University of California, Berkeley](https://www.berkeley.edu/), advised by [Prof. Masayoshi Tomizuka](https://msc.berkeley.edu/people/tomizuka.html) in the Mechanical Systems Control (MSC) Lab. Across academia and industry—including prior research roles and internships at [Google X](https://x.company/) / [Intrinsic](https://www.intrinsic.ai/), [Mitsubishi Electric Research Laboratories (MERL)](https://www.merl.com/), and [FANUC](https://www.fanucamerica.com/)—I have built learning and control algorithms spanning foundation-model-driven grasping, contact-rich precision assembly, deformable linear object manipulation, and autonomous heavy machinery.
+Previously, I was a **Senior Researcher** at [Baidu Research](http://research.baidu.com/) (until May 2024), working on multimodal LLM-driven robotic grasping, sample-efficient reinforcement learning, and autonomous manipulation. I received my Ph.D. from [UC Berkeley](https://www.berkeley.edu/) in Dec 2021, advised by [Prof. Masayoshi Tomizuka](https://msc.berkeley.edu/people/tomizuka.html), and gained earlier industry research experience at [Google X](https://x.company/) / [Intrinsic](https://www.intrinsic.ai/), [MERL](https://www.merl.com/), and [FANUC](https://www.fanucamerica.com/).
 
 </section>
 
 <section id="experience" class="profile-grid">
   <div class="info-card">
-    <h2 class="info-card-title"><i class="fas fa-briefcase" aria-hidden="true"></i> Research &amp; Industry Experience</h2>
+    <h2 class="info-card-title"><i class="fas fa-briefcase" aria-hidden="true"></i> Industry Experience</h2>
     <ul class="timeline-list">
       <li class="timeline-item">
+        <div class="timeline-role">Machine Learning Engineer</div>
+        <div class="timeline-org">Waymo</div>
+        <div class="timeline-meta">Jul 2024 &ndash; Present &middot; Vision-Language Models (VLMs)</div>
+      </li>
+      <li class="timeline-item">
         <div class="timeline-role">Senior Researcher</div>
-        <div class="timeline-org">Baidu Research (Robotics &amp; Autonomous Driving Lab)</div>
-        <div class="timeline-meta">Sunnyvale, CA &middot; Multimodal LLMs, RL &amp; Autonomous Manipulation</div>
+        <div class="timeline-org">Baidu Research</div>
+        <div class="timeline-meta">Until May 2024 &middot; Multimodal LLMs, RL &amp; Robotic Manipulation</div>
       </li>
       <li class="timeline-item">
-        <div class="timeline-role">Prior Industry Robotics Research</div>
+        <div class="timeline-role">Prior Robotics Research</div>
         <div class="timeline-org">Google X / Intrinsic &middot; MERL &middot; FANUC</div>
-        <div class="timeline-meta">Industrial Assembly, Deformable Manipulation &amp; Robot Learning</div>
-      </li>
-      <li class="timeline-item">
-        <div class="timeline-role">Graduate Student Researcher</div>
-        <div class="timeline-org">UC Berkeley &middot; Mechanical Systems Control (MSC) Lab</div>
-        <div class="timeline-meta">Berkeley, CA &middot; Advisor: Prof. Masayoshi Tomizuka</div>
+        <div class="timeline-meta">Robot Learning, Deformable Manipulation &amp; Industrial Assembly</div>
       </li>
     </ul>
   </div>
@@ -41,11 +41,6 @@ I received my Ph.D. (2021) and M.S. (2018) in Mechanical Engineering from the [U
         <div class="timeline-role">Ph.D. in Mechanical Engineering</div>
         <div class="timeline-org">University of California, Berkeley</div>
         <div class="timeline-meta">Dec 2021 &middot; Advisor: Prof. Masayoshi Tomizuka</div>
-      </li>
-      <li class="timeline-item">
-        <div class="timeline-role">M.S. in Mechanical Engineering</div>
-        <div class="timeline-org">University of California, Berkeley</div>
-        <div class="timeline-meta">May 2018</div>
       </li>
       <li class="timeline-item">
         <div class="timeline-role">B.Sc. in Vehicle Engineering</div>
@@ -60,7 +55,7 @@ I received my Ph.D. (2021) and M.S. (2018) in Mechanical Engineering from the [U
   <div class="pub-header-wrap">
     <h2 class="section-heading">Publications &amp; Research</h2>
     <div class="pub-filters" role="toolbar" aria-label="Filter publications by topic">
-      <button type="button" class="pub-filter-btn active" data-filter="all" aria-pressed="true">All (15)</button>
+      <button type="button" class="pub-filter-btn active" data-filter="all" aria-pressed="true">All (14)</button>
       <button type="button" class="pub-filter-btn" data-filter="selected" aria-pressed="false">Selected</button>
       <button type="button" class="pub-filter-btn" data-filter="vlm" aria-pressed="false">Foundation Models &amp; 3D</button>
       <button type="button" class="pub-filter-btn" data-filter="rl" aria-pressed="false">RL &amp; Autonomous Systems</button>
@@ -142,23 +137,11 @@ Adaptive curriculum goal-sampling strategy improving RL generalization across co
 {{< /pub >}}
 
 {{< pub
-  img="/images/rigid_excavation.png"
-  fit="contain"
-  title="Robotic Excavation of Rigid Objects using Offline Reinforcement Learning"
-  authors="**Shiyu Jin**, Zhixian Ye, Liangjun Zhang"
-  venue="arXiv 2023"
-  category="rl"
-  paper="https://arxiv.org/pdf/2303.16427.pdf"
->}}
-Offline RL framework learning robust rigid-object excavation policies from pre-collected interaction trajectories in cluttered granular media.
-{{< /pub >}}
-
-{{< pub
   img="/images/excavation_gif.gif"
   fit="cover"
   title="Autonomous Excavator System for Construction Earth Moving"
   authors="**Shiyu Jin**, Liuwang Kang, Yuan-Chih Peng, Zhenpeng He, Ruitao Song, Lingfeng Qian, Liangjun Zhang"
-  venue="ISARC / ICRA & RSS Workshops 2023"
+  venue="RSS 2023 Workshop"
   category="rl"
   featured="true"
   paper="https://www.iaarc.org/publications/fulltext/07_ICRA_2023_Paper_42.pdf"

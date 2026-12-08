@@ -1,5 +1,5 @@
 baseURL = "https://shiyujin0.github.io/"
-title = "Shiyu Jin | Senior Robotics & AI Researcher (Ph.D., UC Berkeley)"
+title = "Shiyu Jin | Machine Learning Engineer @ Waymo · Ph.D., UC Berkeley"
 languageCode = "en-us"
 theme = "devise"
 relativeURLs = false
@@ -17,17 +17,17 @@ copyright = "&copy; 2026 Shiyu Jin"
 [params]
   author = "Shiyu Jin"
   google_site_verification = "vCXaGKB3jhfmJLzwPdwNN3JCuvxq96kaC0ZCR0M6Xo8"
-  description = "Shiyu Jin is a Senior Researcher at Baidu Research (Sunnyvale, CA) and UC Berkeley Ph.D. specializing in Embodied AI, Robot Learning, Multimodal LLMs, and Robotic Manipulation."
-  keywords = "Shiyu Jin, Robotics Researcher, Embodied AI, Robot Learning, Robotic Manipulation, Multimodal Large Language Model, Reinforcement Learning, Deformable Object Manipulation, UC Berkeley, Baidu Research, Masayoshi Tomizuka"
+  description = "Shiyu Jin is a Machine Learning Engineer at Waymo working on Vision-Language Models (VLMs), previously Senior Researcher at Baidu Research, and Ph.D. from UC Berkeley."
+  keywords = "Shiyu Jin, Waymo, Vision-Language Models, VLM, Machine Learning Engineer, Embodied AI, Robot Learning, Robotic Manipulation, Multimodal Large Language Model, UC Berkeley, Baidu Research, Masayoshi Tomizuka"
   header_title = "Shiyu Jin"
-  header_subtitle = "Senior Researcher @ Baidu Research · Ph.D., UC Berkeley"
+  header_subtitle = "Machine Learning Engineer @ Waymo · Ph.D., UC Berkeley"
   header_email = "jsy [at] berkeley [dot] edu"
   home_image = "/images/shiyujin.jpg"
   recent_posts = 0
   research_tags = [
+    "Vision-Language Models (VLMs)",
     "Embodied AI & Robot Learning",
-    "Multimodal Foundation Models",
-    "Contact-Rich & Deformable Manipulation"
+    "Autonomous Systems & Manipulation"
   ]
   # Uncomment the line below once you drop your CV PDF into static/files/Shiyu_Jin_CV.pdf
   # cv_url = "/files/Shiyu_Jin_CV.pdf"
