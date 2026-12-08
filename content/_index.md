@@ -12,40 +12,6 @@ I received my Ph.D. from [UC Berkeley](https://www.berkeley.edu/) in Dec 2021, a
 
 </section>
 
-<section id="experience" class="profile-grid">
-  <div class="info-card">
-    <h2 class="info-card-title"><i class="fas fa-briefcase" aria-hidden="true"></i> Industry Experience</h2>
-    <ul class="timeline-list">
-      <li class="timeline-item">
-        <div class="timeline-role">Machine Learning Engineer</div>
-        <div class="timeline-org">Waymo</div>
-        <div class="timeline-meta">Jul 2024 &ndash; Present &middot; Vision-Language Models (VLMs)</div>
-      </li>
-      <li class="timeline-item">
-        <div class="timeline-role">Senior Researcher</div>
-        <div class="timeline-org">Baidu Research</div>
-        <div class="timeline-meta">Multimodal LLMs, RL &amp; Robotic Manipulation</div>
-      </li>
-      <li class="timeline-item">
-        <div class="timeline-role">Research Intern</div>
-        <div class="timeline-org">Google X / Intrinsic &middot; MERL</div>
-        <div class="timeline-meta">Robot Learning, Deformable Manipulation &amp; Industrial Assembly</div>
-      </li>
-    </ul>
-  </div>
-
-  <div class="info-card">
-    <h2 class="info-card-title"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Education</h2>
-    <ul class="timeline-list">
-      <li class="timeline-item">
-        <div class="timeline-role">Ph.D.</div>
-        <div class="timeline-org">University of California, Berkeley</div>
-        <div class="timeline-meta">Dec 2021 &middot; Advisor: Prof. Masayoshi Tomizuka</div>
-      </li>
-    </ul>
-  </div>
-</section>
-
 <section id="publications" class="section-block">
   <h2 class="section-heading">Publications &amp; Research</h2>
 
