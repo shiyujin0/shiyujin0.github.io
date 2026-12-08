@@ -38,14 +38,9 @@ Previously, I was a **Senior Researcher** at Baidu Research, working on multimod
     <h2 class="info-card-title"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Education</h2>
     <ul class="timeline-list">
       <li class="timeline-item">
-        <div class="timeline-role">Ph.D. in Mechanical Engineering</div>
+        <div class="timeline-role">Ph.D.</div>
         <div class="timeline-org">University of California, Berkeley</div>
         <div class="timeline-meta">Dec 2021 &middot; Advisor: Prof. Masayoshi Tomizuka</div>
-      </li>
-      <li class="timeline-item">
-        <div class="timeline-role">B.Sc. in Vehicle Engineering</div>
-        <div class="timeline-org">Beijing Institute of Technology</div>
-        <div class="timeline-meta">Jun 2016 &middot; Beijing, China</div>
       </li>
     </ul>
   </div>
