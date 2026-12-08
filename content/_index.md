@@ -57,6 +57,22 @@ Previously, I was a **Senior Researcher** at Baidu Research, working on multimod
   <div class="pub-list">
 
 {{< pub
+  video_src="https://storage.googleapis.com/waymo-uploads/files/site-animations/waymo-driver/sense_solve_go_teaser.mp4"
+  webm_src="https://storage.googleapis.com/waymo-uploads/files/site-animations/waymo-driver/sense_solve_go_teaser.webm"
+  poster="https://lh3.googleusercontent.com/yCmIhXuk-QZQMsDdCL3r_q-Bgqlcghb_39IBE7s5w0Zeh0Ctcc4lDKf1NCSojtNsFXrq6crjMg_oGDhKlTtHinU49QhctQoVLlH7Myy1=w640"
+  fit="cover"
+  title="Vision-Language Models for Autonomous Driving"
+  venue="Waymo · 2024 – Present"
+  venue_note="Machine Learning Engineer"
+  category="vlm"
+  featured="true"
+  website="https://waymo.com/waymo-driver/"
+  website_label="Waymo Driver"
+>}}
+Machine learning engineering on large-scale Vision-Language Models (VLMs) for open-world driving scene understanding, multimodal reasoning, and decision making on the Waymo Driver.
+{{< /pub >}}
+
+{{< pub
   img="/images/reasoning_grasping.png"
   fit="contain"
   title="Reasoning Grasping via Multimodal Large Language Model"
@@ -87,7 +103,7 @@ Reasoning-tuning methodology adapting multimodal LLMs to bridge semantic chain-o
 
 {{< pub
   img="/images/vihe_combined.gif"
-  fit="cover"
+  fit="contain"
   title="VIHE: Virtual In-Hand Eye Transformer for 3D Robotic Manipulation"
   authors="Weiyao Wang, Yutian Lei, **Shiyu Jin**, Gregory D. Hager, Liangjun Zhang"
   venue="IROS 2024"
@@ -129,7 +145,7 @@ Adaptive curriculum goal-sampling strategy improving RL generalization across co
 
 {{< pub
   img="/images/excavation_gif.gif"
-  fit="cover"
+  fit="contain"
   title="Autonomous Excavator System for Construction Earth Moving"
   authors="**Shiyu Jin**, Liuwang Kang, Yuan-Chih Peng, Zhenpeng He, Ruitao Song, Lingfeng Qian, Liangjun Zhang"
   venue="RSS 2023 Workshop"
@@ -143,7 +159,7 @@ Full-stack perception, planning, and control system deployed on full-scale auton
 
 {{< pub
   img="/images/wheel_loader_simulation.gif"
-  fit="cover"
+  fit="contain"
   title="Autonomous Wheel Loader Simulation"
   authors="**Shiyu Jin**"
   venue="Simulation & Autonomy"
@@ -168,7 +184,7 @@ Hierarchical spatial representation integrating high-level path planning and low
 
 {{< pub
   img="/images/ral22_gnn.gif"
-  fit="cover"
+  fit="contain"
   title="Offline-Online Learning of Deformation Model for Cable Manipulation with Graph Neural Networks"
   authors="Changhao Wang, Yuyou Zhang, Xiang Zhang, Zheng Wu, Xinghao Zhu, **Shiyu Jin**, Te Tang, Masayoshi Tomizuka"
   venue="IEEE RA-L 2022"
@@ -182,7 +198,7 @@ Combines offline Graph Neural Network deformation pretraining with online residu
 
 {{< pub
   img="/images/insert_primitive.gif"
-  fit="cover"
+  fit="contain"
   title="Learning Insertion Primitives with Hybrid Action Space for Robotic Assembly Tasks"
   authors="Xiang Zhang, **Shiyu Jin**, Changhao Wang, Xinghao Zhu, Masayoshi Tomizuka"
   venue="ICRA 2022"

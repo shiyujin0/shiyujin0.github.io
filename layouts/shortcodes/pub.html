@@ -1,4 +1,7 @@
-{{- $img := .Get "img" -}}
+{{- $img := .Get "img" | default "" -}}
+{{- $videoSrc := .Get "video_src" | default "" -}}
+{{- $webmSrc := .Get "webm_src" | default "" -}}
+{{- $posterParam := .Get "poster" | default "" -}}
 {{- $title := .Get "title" -}}
 {{- $authors := .Get "authors" -}}
 {{- $venue := .Get "venue" -}}
@@ -7,36 +10,48 @@
 {{- $featured := .Get "featured" | default "false" -}}
 {{- $paper := .Get "paper" -}}
 {{- $website := .Get "website" -}}
+{{- $websiteLabel := .Get "website_label" | default "Project" -}}
 {{- $code := .Get "code" -}}
 {{- $video := .Get "video" -}}
 {{- $fit := .Get "fit" | default "contain" -}}
+{{- $fitClass := cond (eq $fit "cover") " pub-thumb-cover" " pub-thumb-contain" -}}
 {{- $isGif := strings.HasSuffix (lower $img) ".gif" -}}
 {{- $baseNoExt := strings.TrimSuffix ".gif" $img -}}
 {{- $mp4Rel := printf "%s.mp4" $baseNoExt -}}
 {{- $posterRel := printf "%s_poster.jpg" $baseNoExt -}}
-{{- $hasMp4 := and $isGif (fileExists (printf "static/%s" (strings.TrimPrefix "/" $mp4Rel))) -}}
+{{- $hasLocalMp4 := and $isGif (fileExists (printf "static/%s" (strings.TrimPrefix "/" $mp4Rel))) -}}
 <article class="pub-card{{ if eq $featured "true" }} pub-card-featured{{ end }}" data-category="{{ $category }}{{ if eq $featured "true" }} selected{{ end }}">
-    <div class="pub-thumb-wrap">
+    <div class="pub-thumb-wrap{{ if eq $fit "cover" }} pub-thumb-wrap-cover{{ end }}">
         {{- $primaryLink := or $website $paper $video $code -}}
         {{- if $primaryLink -}}
         <a href="{{ $primaryLink | safeURL }}" target="_blank" rel="noopener" tabindex="-1" aria-label="{{ $title }}">
-            {{- if $hasMp4 -}}
-            <video class="pub-thumb{{ if eq $fit "contain" }} pub-thumb-contain{{ end }}" autoplay loop muted playsinline preload="metadata" poster="{{ $posterRel }}" aria-label="{{ $title }} — Shiyu Jin">
+            {{- if $videoSrc -}}
+            <video class="pub-thumb{{ $fitClass }}" autoplay loop muted playsinline preload="metadata"{{ with $posterParam }} poster="{{ . | safeURL }}"{{ end }} aria-label="{{ $title }} — Shiyu Jin">
+                {{- with $webmSrc }}<source src="{{ . | safeURL }}" type="video/webm" />{{ end -}}
+                <source src="{{ $videoSrc | safeURL }}" type="video/mp4" />
+            </video>
+            {{- else if $hasLocalMp4 -}}
+            <video class="pub-thumb{{ $fitClass }}" autoplay loop muted playsinline preload="metadata" poster="{{ $posterRel }}" aria-label="{{ $title }} — Shiyu Jin">
                 <source src="{{ $mp4Rel }}" type="video/mp4" />
-                <img class="pub-thumb{{ if eq $fit "contain" }} pub-thumb-contain{{ end }}" src="{{ $img }}" alt="{{ $title }} — Shiyu Jin" />
+                <img class="pub-thumb{{ $fitClass }}" src="{{ $img }}" alt="{{ $title }} — Shiyu Jin" />
             </video>
             {{- else -}}
-            <img class="pub-thumb{{ if eq $fit "contain" }} pub-thumb-contain{{ end }}" src="{{ $img }}" alt="{{ $title }} — Shiyu Jin" decoding="async" />
+            <img class="pub-thumb{{ $fitClass }}" src="{{ $img }}" alt="{{ $title }} — Shiyu Jin" decoding="async" />
             {{- end -}}
         </a>
         {{- else -}}
-            {{- if $hasMp4 -}}
-            <video class="pub-thumb{{ if eq $fit "contain" }} pub-thumb-contain{{ end }}" autoplay loop muted playsinline preload="metadata" poster="{{ $posterRel }}" aria-label="{{ $title }} — Shiyu Jin">
+            {{- if $videoSrc -}}
+            <video class="pub-thumb{{ $fitClass }}" autoplay loop muted playsinline preload="metadata"{{ with $posterParam }} poster="{{ . | safeURL }}"{{ end }} aria-label="{{ $title }} — Shiyu Jin">
+                {{- with $webmSrc }}<source src="{{ . | safeURL }}" type="video/webm" />{{ end -}}
+                <source src="{{ $videoSrc | safeURL }}" type="video/mp4" />
+            </video>
+            {{- else if $hasLocalMp4 -}}
+            <video class="pub-thumb{{ $fitClass }}" autoplay loop muted playsinline preload="metadata" poster="{{ $posterRel }}" aria-label="{{ $title }} — Shiyu Jin">
                 <source src="{{ $mp4Rel }}" type="video/mp4" />
-                <img class="pub-thumb{{ if eq $fit "contain" }} pub-thumb-contain{{ end }}" src="{{ $img }}" alt="{{ $title }} — Shiyu Jin" />
+                <img class="pub-thumb{{ $fitClass }}" src="{{ $img }}" alt="{{ $title }} — Shiyu Jin" />
             </video>
             {{- else -}}
-            <img class="pub-thumb{{ if eq $fit "contain" }} pub-thumb-contain{{ end }}" src="{{ $img }}" alt="{{ $title }} — Shiyu Jin" decoding="async" />
+            <img class="pub-thumb{{ $fitClass }}" src="{{ $img }}" alt="{{ $title }} — Shiyu Jin" decoding="async" />
             {{- end -}}
         {{- end -}}
     </div>
@@ -50,7 +65,9 @@
             {{ $title }}
             {{- end -}}
         </h3>
-        <p class="pub-authors">{{ $authors | markdownify }}</p>
+        {{- with $authors -}}
+        <p class="pub-authors">{{ . | markdownify }}</p>
+        {{- end -}}
         {{- if or $venue $venueNote -}}
         <div class="pub-meta">
             {{- with $venue -}}<span class="pub-venue">{{ . }}</span>{{- end -}}
@@ -70,7 +87,7 @@
             {{- end -}}
             {{- with $website -}}
             <a class="pub-btn" href="{{ . | safeURL }}" target="_blank" rel="noopener">
-                <i class="fas fa-globe" aria-hidden="true"></i> Project
+                <i class="fas fa-globe" aria-hidden="true"></i> {{ $websiteLabel }}
             </a>
             {{- end -}}
             {{- with $code -}}

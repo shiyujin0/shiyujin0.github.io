@@ -456,9 +456,18 @@ hr {
     transition: transform 0.25s ease;
 }
 
+.pub-thumb-wrap-cover {
+    padding: 0;
+}
+
 .pub-thumb-contain {
     object-fit: contain;
     background-color: #ffffff;
+}
+
+.pub-thumb-cover {
+    object-fit: cover;
+    border-radius: 0;
 }
 
 .pub-card:hover .pub-thumb {
