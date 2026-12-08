@@ -44,16 +44,6 @@ copyright = "&copy; 2026 Shiyu Jin"
     href = "https://scholar.google.com/citations?user=GdYgso8AAAAJ&hl=en"
 
   [[params.social]]
-    label = "GitHub"
-    fa_icon = "fab fa-github"
-    href = "https://github.com/shiyujin0"
-
-  [[params.social]]
     label = "LinkedIn"
     fa_icon = "fab fa-linkedin-in"
     href = "https://www.linkedin.com/in/shiyu-jin-320553124/"
-
-  [[params.social]]
-    label = "Email"
-    fa_icon = "fas fa-envelope"
-    href = "mailto:jsy@berkeley.edu"
