@@ -4,7 +4,8 @@ languageCode = "en-us"
 theme = "devise"
 relativeURLs = false
 enableEmoji = true
-googleAnalytics = "G-4KBSJL08XE"
+# Create your own GA4 Measurement ID at https://analytics.google.com/ if you want visitor analytics:
+# googleAnalytics = "G-XXXXXXXXXX"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 copyright = "&copy; 2026 Shiyu Jin"
